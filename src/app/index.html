@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nhận dạng biển báo giao thông</title>
+    <link rel="stylesheet" href="../static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Nhận dạng biển báo giao thông</h1>
+      </header>
+
+      <main>
+        <div class="content-wrapper">
+          <div class="result-section">
+            <h2>Kết quả</h2>
+            <div id="resultContent" class="result-content">
+              <div class="empty-state">
+                <p>Upload ảnh để xem kết quả dự đoán</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="upload-section">
+            <h2>Tải ảnh lên</h2>
+            <div class="upload-box" id="uploadBox">
+              <input type="file" id="imageInput" accept="image/*" hidden />
+              <div
+                class="upload-area"
+                onclick="document.getElementById('imageInput').click()"
+              >
+                <div class="upload-icon">
+                  <svg
+                    width="48"
+                    height="48"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="17 8 12 3 7 8"></polyline>
+                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                  </svg>
+                </div>
+                <p class="upload-text">Kéo thả ảnh vào đây</p>
+                <p class="upload-or">Hoặc</p>
+                <button class="browse-btn">Chọn file</button>
+              </div>
+            </div>
+            <div id="preview" class="preview hidden"></div>
+          </div>
+        </div>
+      </main>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Đang xử lý...</p>
+      </div>
+
+      <div id="error" class="error hidden"></div>
+    </div>
+
+    <script src="../static/main.js"></script>
+  </body>
+</html>
